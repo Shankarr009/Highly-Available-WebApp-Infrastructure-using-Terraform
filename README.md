@@ -572,14 +572,3 @@ Possible improvements:
 * CI/CD Pipeline using GitHub Actions or GitLab CI
 * Terraform Remote State in S3
 
----
-
-# Author
-
-Shankar Ram Suthar
-
-B.Tech Computer Science & Engineering
-
-Project Focus:
-AWS Cloud Infrastructure | Terraform | Networking | DevOps
-
