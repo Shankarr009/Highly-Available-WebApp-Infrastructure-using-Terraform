@@ -1,8 +1,10 @@
+# aws provider
 provider "aws" {
   region = "ap-south-1"
 
 }
 
+#Main vpc infra
 resource "aws_vpc" "my_vpc" {
   cidr_block           = var.cidr_block
   enable_dns_hostnames = true
